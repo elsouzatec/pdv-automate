@@ -1,0 +1,2 @@
+1.7.0
+42965560b68fe9287fe8427fa86a9e8689bba74698aee9508e68ba2a08b5acd7  pdv-automate-1.7.0.apk

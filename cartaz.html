@@ -1,0 +1,49 @@
+<!doctype html>
+<!-- Modelo do cartaz A4 com o QR (scripts/gerar_pagina_de_download.py preenche os campos entre chaves duplas). Abra no navegador e imprima. -->
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cartaz: baixe o PDV Automate</title>
+<style>
+  @page { size: A4; margin: 14mm; }
+  * { box-sizing: border-box; }
+  html { color-scheme: light; }
+  body { margin: 0; font: 16px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: #16202c; background: #fff; }
+  .folha { width: 182mm; min-height: 265mm; margin: 0 auto; padding: 10mm 0; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 7mm; }
+  .marca { display: flex; align-items: center; gap: 5mm; }
+  .marca img { width: 26mm; height: 26mm; }
+  h1 { font-size: 34pt; margin: 0; color: #1259b8; }
+  .lema { font-size: 16pt; margin: 0; color: #3b4756; }
+  .qr { width: 120mm; height: 120mm; }
+  .chamada { font-size: 22pt; font-weight: 700; margin: 0; }
+  .endereco { font: 13pt ui-monospace, monospace; color: #3b4756; margin: 0; }
+  ol { text-align: left; font-size: 13pt; margin: 0; padding-left: 1.3em; max-width: 150mm; }
+  ol li { margin: 1.5mm 0; }
+  .rodape { margin-top: auto; font-size: 11pt; color: #5a6675; }
+  .so-na-tela { font-size: 12pt; color: #5a6675; }
+  @media print { .so-na-tela { display: none; } }
+</style>
+</head>
+<body>
+<div class="folha">
+  <p class="so-na-tela">Imprima esta página (Ctrl+P), em A4. Ela não aparece impressa.</p>
+  <div class="marca">
+    <img src="icone.png" alt="">
+    <div>
+      <h1>PDV Automate</h1>
+      <p class="lema">O caixa do mercadinho no celular</p>
+    </div>
+  </div>
+  <img class="qr" src="qr.svg" alt="QR com o endereço da página de download">
+  <p class="chamada">Aponte a câmera do celular e baixe o app</p>
+  <p class="endereco">elsouzatec.github.io/pdv-automate</p>
+  <ol>
+    <li>Abra a câmera do celular e aponte para o QR.</li>
+    <li>Toque no endereço que aparecer e em "Baixar o app".</li>
+    <li>Siga os passos da página para instalar. Na primeira abertura, use internet.</li>
+  </ol>
+  <p class="rodape">Para celulares Android 11 ou mais novos · Suporte pelo WhatsApp: (91) 98421-1468</p>
+</div>
+</body>
+</html>
