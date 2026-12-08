@@ -1,2 +1,2 @@
-1.7.0
-42965560b68fe9287fe8427fa86a9e8689bba74698aee9508e68ba2a08b5acd7  pdv-automate-1.7.0.apk
+1.7.1
+316e601c5baad1b58064ab06d8f809717edd3cecd79c91e73835a6df58e4ce7f  pdv-automate-1.7.1.apk
